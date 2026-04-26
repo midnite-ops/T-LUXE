@@ -22,9 +22,12 @@ body {
     @apply w-full md:h-[80%] h-1/2 absolute bottom-0  md:object-contain object-bottom object-cover;
   }
   #hero{
-    @apply relative z-10 min-h-dvh w-full border border-transparent;
+    @apply relative z-10 min-h-dvh w-full ;
   }
   .noisy {
     @apply absolute z-1 inset-0 size-full bg-[url("/images/noise.png")];
+  }
+  .container-spacing{
+    @apply px-10
   }
 }
