@@ -16,9 +16,9 @@ const Hero = () => {
   return (
     <>
       <section id="hero" className="px-52 mx-auto h-screen flex flex-col justify-between overflow-hidden">
-        <div className="flex flex-col justify-between items-center mt-20 z-100" >
+        <div className="flex md:flex-col justify-between items-center mt-20 z-100" >
           <div>
-            <h1 className="text-[200px] font-bold font-didot title">T-LUXE</h1>
+            <h1 className="text-[100px] font-bold font-didot title">T-LUXE</h1>
           </div>
           <div className="bg-white py-4 px-50 "></div>
         </div>

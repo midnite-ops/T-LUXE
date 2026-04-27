@@ -26,7 +26,7 @@ const About = () => {
                         Each piece reflects craftsmanship and quiet elegance.
                     </p>
 
-                    <div className="space-y-2 text-sm uppercase tracking-widest text-gray-500">
+                    <div className="space-y-2 text-sm uppercase  text-gray-500">
                         <p>Swiss Movement</p>
                         <p>Sapphire Crystal</p>
                         <p>Water Resistant</p>
