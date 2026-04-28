@@ -17,9 +17,7 @@ const Watch = () => {
     })
   return (
     <div id='hero'>
-        <div className="video absolute inset-0">
-        <video src="/watch-video.mp4" className="mx-auto w-full" muted playsInline preload="auto" ref={videoRef}/>
-      </div>
+        
       <div className='noisy'/>
     </div>
   )

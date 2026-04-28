@@ -6,15 +6,14 @@ const About = () => {
 
         const tl = gsap.timeline({scrollTrigger: {trigger: '#about', start: 'top top', end:'+=4000',  scrub: 1, pin: true}})
         tl.from('.reveal', { x: 0, y: -500 , ease: 'power1.inOut', opacity: 0, borderRadius: '100%', scale: 0.8,})
-        // tl.fromTo('.reveal', {scale: 0, transformOrigin: 'top right'}, {scale: 20, ease: 'power1.inOut'})
-        tl.from('.content', {opacity: 0, stagger: 0.05,  ease: 'power1.inOut', duration: 1})
+        tl.from('.about-content', {opacity: 0, stagger: 0.05,  ease: 'power1.inOut', duration: 1})
     },[])
     
     
   return (
     <section id="about" className="relative bg-white h-screen ">
         <div className="z-20 container-spacing pt-20">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 w-full content">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 w-full about-content">
 
                 <div className="flex flex-col justify-center space-y-6">
                     <h2 className="text-6xl font-semibold font-didot">

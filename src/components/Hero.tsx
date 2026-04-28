@@ -1,15 +1,44 @@
 import { useGSAP } from "@gsap/react"
 import gsap from "gsap"
 import { SplitText } from "gsap/all"
+import { useRef } from "react"
+
 
 const Hero = () => {
+  const containerRef = useRef<HTMLDivElement>(null)
+
   useGSAP(() => {
+
     const titleSplit = SplitText.create('.title', {type: 'words, chars'})
     
     const tl = gsap.timeline({scrollTrigger:{trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true}})
-    gsap.from(titleSplit.words, {opacity: 0, yPercent: 100, ease: 'back.inOut', duration: 1, stagger:0.05})
+    gsap.from(titleSplit.chars, {yPercent: 100, ease: 'back.inOut', stagger: 0.02, opacity:0, duration:1.2})
     tl.to('.w-right', {x: 50, y: -100, duration: 5, })
     tl.to('.w-left', {x: -50, y: 100, duration: 5, })
+
+    if (!containerRef.current) return
+
+    const text = "Built For Presence"
+    
+    // Split text into individual characters
+    const chars = text.split('')
+    
+    // Create span for each character
+    containerRef.current.innerHTML = chars
+      .map(char => `<span class="inline-block opacity-0">${char === ' ' ? '&nbsp;' : char}</span>`)
+      .join('')
+
+    // Get all character spans
+    const charElements = containerRef.current.querySelectorAll('span')
+
+    // Animate each character appearing
+    gsap.to(charElements, {
+      opacity: 1,
+      duration: 3,              // Each letter takes 0.05s
+      stagger: 0.05,               // 0.05s delay between letters
+      ease: "none",
+      delay: 1
+    })
     
   }, [])
   
@@ -18,12 +47,12 @@ const Hero = () => {
       <section id="hero" className="px-52 mx-auto h-screen flex flex-col justify-between overflow-hidden">
         <div className="flex md:flex-col justify-between items-center mt-20 z-100" >
           <div>
-            <h1 className="text-[100px] font-bold font-didot title">T-LUXE</h1>
+            <h1 className="text-[100px] md:text-[200px] font-bold font-didot title">T-LUXE</h1>
           </div>
           <div className="bg-white py-4 px-50 "></div>
         </div>
-        <div className="pb-30"> 
-          <h2 className="font-allura w-full text-9xl tracking-widest text-center">Built for presence</h2>
+        <div className="pb-20"> 
+          <h2 className="font-allura w-full text-9xl tracking-wide text-center" ref={containerRef}>Built for presence</h2>
         </div>
 
         <div className="noisy"/>

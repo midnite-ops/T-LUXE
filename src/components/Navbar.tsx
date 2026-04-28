@@ -14,10 +14,6 @@ const Navbar = () => {
         id: '#home'
     },
     {
-        title: 'About Us',
-        id: '#about'
-    },
-    {
         title: 'Collection',
         id: '#collection'
     },

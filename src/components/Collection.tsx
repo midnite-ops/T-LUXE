@@ -218,7 +218,7 @@ export default function RolexCardStack() {
       {/* Main card stack section */}
       <section ref={containerRef} className="relative ">
         {/* Container that stays pinned while scrolling */}
-        <div className="h-screen p-10 flex items-center justify-center overflow-hidden">
+        <div className="h-screen  flex items-center justify-center overflow-hidden">
           {/* Render all cards stacked on top of each other */}
           {watches.map((watch, index) => (
             <div
@@ -235,7 +235,7 @@ export default function RolexCardStack() {
               `}
             >
               {/* Card content */}
-              <div className="flex-1">
+              <div className="flex-1 h-[50%] md:h-auto">
                 <img
                   src={watch.image}
                   alt={watch.title}
@@ -243,7 +243,7 @@ export default function RolexCardStack() {
                 />
               </div>
               
-              <div className="md:w-1/2 flex  flex-1 flex-col justify-center text-black z-10">
+              <div className="md:w-1/2 flex flex-1 flex-col justify-center text-black z-10">
                 <div className="max-w-2xl">
                   <h2 className="text-4xl font-didot md:text-6xl font-bold mb-4 leading-tight">
                     {watch.title}
