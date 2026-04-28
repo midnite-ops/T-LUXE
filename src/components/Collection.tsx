@@ -40,7 +40,6 @@ export default function RolexCardStack() {
   // ===================================
 
   // Track which card is currently active (visible)
-  const [activeIndex, setActiveIndex] = useState<number>(0);
 
   // ===================================
   // DATA
@@ -121,17 +120,6 @@ export default function RolexCardStack() {
         scrub: 1, // Smooth scrubbing (1 = 1 second lag)
         pin: true, // Pin (freeze) the container while scrolling
         anticipatePin: 1, // Smooth pin activation
-
-        // Update active index as user scrolls
-        onUpdate: (self) => {
-          // self.progress goes from 0 to 1 as you scroll through the trigger
-          // Multiply by number of cards and floor to get current card index
-          const currentIndex = Math.min(
-            Math.floor(self.progress * cards.length),
-            cards.length - 1,
-          );
-          setActiveIndex(currentIndex);
-        },
       },
     });
 
