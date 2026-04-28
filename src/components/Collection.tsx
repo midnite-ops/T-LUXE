@@ -1,4 +1,4 @@
-import { useRef, useEffect, useState } from "react";
+import { useRef, useEffect } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -181,21 +181,21 @@ export default function RolexCardStack() {
   // ===================================
 
   // Scroll to a specific card when progress indicator is clicked
-  const scrollToCard = (index: number) => {
-    if (!containerRef.current) return;
+  // const scrollToCard = (index: number) => {
+  //   if (!containerRef.current) return;
 
-    // Calculate scroll position for this card
-    const containerTop = containerRef.current.offsetTop;
-    const containerHeight = containerRef.current.offsetHeight;
-    const progress = index / watches.length;
-    const targetScroll = containerTop + progress * containerHeight;
+  //   // Calculate scroll position for this card
+  //   const containerTop = containerRef.current.offsetTop;
+  //   const containerHeight = containerRef.current.offsetHeight;
+  //   const progress = index / watches.length;
+  //   const targetScroll = containerTop + progress * containerHeight;
 
-    // Smooth scroll to position
-    window.scrollTo({
-      top: targetScroll,
-      behavior: "smooth",
-    });
-  };
+  //   // Smooth scroll to position
+  //   window.scrollTo({
+  //     top: targetScroll,
+  //     behavior: "smooth",
+  //   });
+  // };
 
   // ===================================
   // RENDER
