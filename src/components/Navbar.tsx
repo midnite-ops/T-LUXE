@@ -23,7 +23,7 @@ const Navbar = () => {
     }
 ]
   return (
-    <nav id='nav' className="flex justify-between items-center fixed top w-full z-50 px-20 py-5 ">
+    <nav id='nav' className="flex justify-between items-center fixed top w-full z-50 px-10 md:px-20 py-5 ">
         <div>
             <h2 className="font-didot text-lg font-bold">T-LUXE</h2>
         </div>

@@ -44,25 +44,25 @@ const Hero = () => {
   
   return (
     <>
-      <section id="hero" className="px-52 mx-auto h-screen flex flex-col justify-between overflow-hidden">
-        <div className="flex md:flex-col justify-between items-center mt-20 z-100" >
+      <section id="hero" className="px-10 md:px-32 lg:px-52 mx-auto h-screen flex flex-col gap-20 md:gap-30 justify-center overflow-hidden">
+        <div className="flex flex-col justify-between items-center mt-20 z-100" >
           <div>
-            <h1 className="text-[100px] md:text-[200px] font-bold font-didot title">T-LUXE</h1>
+            <h1 className="text-[80px] md:text-[200px] font-bold font-didot title">T-LUXE</h1>
           </div>
-          <div className="bg-white py-4 px-50 "></div>
+          <div className="bg-white py-4 px-15 md:px-50 "></div>
         </div>
-        <div className="pb-20"> 
-          <h2 className="font-allura w-full text-9xl tracking-wide text-center" ref={containerRef}>Built for presence</h2>
+        <div className="pb-20 "> 
+          <h2 className="font-allura w-full text-5xl md:text-9xl tracking-wide text-center" ref={containerRef}>Built for presence</h2>
         </div>
 
         <div className="noisy"/>
 
         <div className="absolute inset-0 z-0">
-          <div className="absolute -right-50 top-0">
+          <div className="absolute -right-70 md:-right-50 top-0">
             <img className="opacity-25 w-right rotate-6" src="/images/hero/watch-2.png" alt="image of a watch" />
           </div>
 
-          <div className="absolute -left-60 top-50">
+          <div className="absolute bottom-0 -left-70 md:-left-60 md:top-50">
             <img id="w-left" className="opacity-25 w-left" src="/images/hero/watch-1.png" alt="image of a watch" />
           </div>
         </div>
